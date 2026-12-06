@@ -6,7 +6,7 @@ cffi==2.1.1
 chardet==7.7.0
 click==8.5.1
 colorama==0.4.6
-cryptography==50.0.2
+cryptography==51.0.1
 distlib==0.4.4
 filelock==4.2.11
 Flask==3.1.3
